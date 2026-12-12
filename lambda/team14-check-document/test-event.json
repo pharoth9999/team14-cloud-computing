@@ -1,0 +1,12 @@
+{
+  "Records": [
+    {
+      "eventSource": "aws:s3",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": { "name": "team14-documents-<Account ID>" },
+        "object": { "key": "incoming/test-001/test.pdf", "size": 52310 }
+      }
+    }
+  ]
+}
