@@ -2,10 +2,10 @@
 
 - **Team:** Team 14
 - **Project name:** University Resource Sharing System
-- **Team repository URL:**
-- **Lab session date:**
-- **Members present:**
-- **Report written by:**
+- **Team repository URL: https://github.com/pharoth9999/team14-cloud-computing.git**
+- **Lab session date: 12/15/2026**
+- **Members present: Thy Pharoth**
+- **Report written by: Thy Pharoth & Sam Nangalex**
 
 ---
 
