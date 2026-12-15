@@ -4,7 +4,7 @@
 - **Project name:** University Resource Sharing System
 - **Team repository URL: https://github.com/pharoth9999/team14-cloud-computing.git**
 - **Lab session date: 12/15/2026**
-- **Members present: Thy Pharoth**
+- **Members present: Thy Pharoth & Sam Nangalex & Peng Seyha & Oun Rithi & Rom Tola**
 - **Report written by: Thy Pharoth & Sam Nangalex**
 
 ---
