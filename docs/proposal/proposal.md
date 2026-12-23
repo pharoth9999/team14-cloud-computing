@@ -3,8 +3,8 @@
 - **Team:** Team 14
 - **App name:** Techno Share (University Resource Sharing System)
 - **Team repository URL:** https://github.com/pharoth9999/team14-cloud-computing.git
-- **Report written by:** <name(s)>
-- **Date:** <submission date>
+- **Report written by:** Sam Nangalex, Thy Pharoth,  Peng Seyha, Oun Rithi, Rom Tola
+- **Date:** 12/23/2026
 
 ## 1. The problem and the users
 
