@@ -93,7 +93,7 @@ The estimate is $11.36 above the Learner Lab's $50 budget if every resource runs
 | Oun Rithi | e20220420 | Backend | NestJS API, PostgreSQL, authorization, Lambda | <name> |
 | Rom Tola| e20220305 | Frontend | Vue pages, document and book flows, API integration | <name> |
 | Thy Pharoth | e20220886 | Storage and file workflow | S3 buckets, upload/download flow, file validation | <name> |
-| Sam Nangalex | e20220253 | Quality and documents | Review/demo checks, architecture diagram, proposal | <name> |
+| Sam Nangalex | e20220253 | Quality and documents | Review checks, Report, architecture diagram, proposal | <name> |
 
 ## 7. Risks
 
@@ -109,17 +109,18 @@ The estimate is $11.36 above the Learner Lab's $50 budget if every resource runs
 
 | Task | Owner | Done when | Due |
 |---|---|---|---|
-| Align Archboard block names and AWS service settings with this proposal | <name> | The editable diagram shows the same names, two AZs, private database, S3 buckets, and event flow | <date> |
-| Deploy the VPC, ALB, and two API servers | <name> | Both API targets pass health checks and the ALB routes requests | <date> |
-| Connect the API to RDS and private S3 documents | <name> | A student can submit and retrieve a document using the planned authorization flow | <date> |
-| Complete the Vue student and moderator workflows | <name> | Students can submit and browse documents; a moderator can approve or reject one | <date> |
-| Add the S3-triggered document-check Lambda if time and budget allow | <name> | An upload event moves a valid test file to pending and an invalid one to rejected | <date> |
+| Align Archboard names and services with the proposal; capture the cost estimate | Sam Nangalex | The editable diagram, proposal, cost table, and screenshot use matching Team 14 names and settings | <date> |
+| Build the VPC, two AZ subnet layout, security groups, and ALB | Peng Seyha | The ALB is associated with both public subnets and forwards HTTPS requests to its targets | <date> |
+| Deploy both EC2 API targets and connect the backend to PostgreSQL | Oun Rithi | Both targets pass health checks; registration, login, and document metadata work with RDS | <date> |
+| Configure the private documents bucket and authorized upload/download flow | Thy Pharoth | The API issues short-lived URLs only after authorization; the browser can upload and download a test file | <date> |
+| Complete the Vue student and moderator flows | Rom Tola | A student can submit and browse a document, and a moderator can approve or reject it | <date> |
+| Add the S3-triggered document-check Lambda if time and budget allow | Thy Pharoth | A test upload triggers the function and a valid/invalid file is routed to the expected location | <date> |
 
 ---
 
 ## Before the leader sends
 
-- [ ] Fill in the report author, names, IDs, dates, and calculator share link.
+- [ ] Fill in the report author, submission date, task due dates, backup assignments, and calculator share link.
 - [ ] Confirm the S3 estimate includes the frontend bucket.
 - [ ] Make the Archboard block labels match the `team14-` names used here.
 - [ ] Check that the embedded SVG and read-only share link show the same current design.
